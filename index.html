@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KFC Slider</title>
+  <link rel="stylesheet" href="./bootstrap/bootstrap.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- google fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Itim&display=swap" rel="stylesheet">
+  <style>
+    *{
+      box-sizing: border-box;
+      padding: 0;
+      margin: 0;
+      font-family: "Itim", cursive;
+    }
+    /* Slayder rasmlari ustidagi qatlamlar har doim matndan pastda, rasmdan tepada turishi uchun */
+    .carousel-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.55);
+      z-index: 1;
+    }
+
+    .carousel-content {
+      z-index: 2;
+    }
+  </style>
+</head>
+
+<body class="bg-light">
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white py-3 shadow-sm">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <img src="kfc-logo.png" alt="KFC" height="25">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+          <ul class="navbar-nav gap-4">
+            <li class="nav-item"><a class="nav-link fw-bold text-dark text-uppercase small" href="#">Menu</a></li>
+            <li class="nav-item"><a class="nav-link fw-bold text-dark text-uppercase small" href="#">Takliflar</a></li>
+            <li class="nav-item"><a class="nav-link fw-bold text-dark text-uppercase small" href="#">Restoranlar</a>
+            </li>
+            <li class="nav-item"><a class="nav-link fw-bold text-dark text-uppercase small" href="#">Biz haqimizda</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="d-flex align-items-center gap-3">
+          <a href="#" class="text-secondary position-relative"><i class="bi bi-cart3 fs-5"></i></a>
+          <a href="#" class="text-secondary position-relative">
+            <i class="bi bi-bell fs-5"></i>
+            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+              style="font-size: 10px;">1</span>
+          </a>
+          <a href="#"><img src="avatar.png" alt="Profile" class="rounded-circle" width="35" height="35"></a>
+        </div>
+      </div>
+    </nav>
+
+    <div id="kfcHeroCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <div class="carousel-item active position-relative text-center">
+          <img src="https://i.pinimg.com/736x/b8/a9/e3/b8a9e3656271c4fadbc45c81b3989934.jpg" class="d-block w-100"
+            alt="KFC Banner 1" style="height: 550px; object-fit: cover;">
+          <div class="carousel-overlay"></div>
+          <div class="position-absolute top-50 start-50 translate-middle text-white w-75 p-4 carousel-content">
+            <h1 class="display-3 fw-bold mb-2 tracking-wide text-uppercase">WELCOME TO KFC</h1>
+            <h3 class="h5 fw-semibold mb-3">Ma'zali ta'm va yaxshi kayfiyat</h3>
+            <p class="small opacity-90 mx-auto" style="max-width: 600px;">KFC siz uchun eng to'g'ri tanlov. Do'stlar
+              davrasida bo'ling.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item position-relative text-center">
+          <img src="https://youmarket.shop/images/detailed/2259/%D0%A1%D1%82%D1%80%D0%B8%D0%BF%D1%81%D1%8B_3bpn-1c.jpg"
+            class="d-block w-100" alt="KFC Banner 2" style="height: 550px; object-fit: cover;">
+          <div class="carousel-overlay"></div>
+          <div class="position-absolute top-50 start-50 translate-middle text-white w-75 p-4 carousel-content">
+            <h1 class="display-3 fw-bold mb-2 tracking-wide text-uppercase">ENG SHIRIN STRIPSLAR</h1>
+            <h3 class="h5 fw-semibold mb-3">Qarsildoq va issiqqina</h3>
+            <p class="small opacity-90 mx-auto" style="max-width: 600px;">Haqiqiy tovuq go'shtidan tayyorlangan ajoyib
+              ta'm faqat bizda.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item position-relative text-center">
+          <img src="https://t3.ftcdn.net/jpg/14/55/05/62/360_F_1455056251_gWE9uPqvFu922nGoCcgoC4A9TPl80Iw0.jpg"
+            class="d-block w-100" alt="KFC Banner 3" style="height: 550px; object-fit: cover;">
+          <div class="carousel-overlay"></div>
+          <div class="position-absolute top-50 start-50 translate-middle text-white w-75 p-4 carousel-content">
+            <h1 class="display-3 fw-bold mb-2 tracking-wide text-uppercase">CHEGIRMA VA TAKLIFLAR</h1>
+            <h3 class="h5 fw-semibold mb-3">Do'stlaringiz bilan keling</h3>
+            <p class="small opacity-90 mx-auto" style="max-width: 600px;">Katta setlar va oilaviy menyular uchun maxsus
+              aksiyalar.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#kfcHeroCarousel" data-bs-slide="prev"
+        style="z-index: 3;">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#kfcHeroCarousel" data-bs-slide="next"
+        style="z-index: 3;">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+  <main class="py-5">
+    <div class="container">
+      <div class="row">
+        <div class="">
+          <div class="accordion" id="accordionExample">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+                  aria-expanded="true" aria-controls="collapseOne">
+                  🍗 Zinger Burger
+                </button>
+              </h2>
+              <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                  KFC’ning eng mashhur burgeri — ziravorli tovuq file, yangi salat barglari va maxsus mayonezli sous
+                  bilan
+                  tayyorlangan issiq, tiniq bulka ichida.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                  🍔 Twister
+                </button>
+              </h2>
+              <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                  Bu so'z odatda burgerlarni tavsiflashda ishlatiladi, lekin metaforik ma'noda boshqa narsalarni ham
+                  burgerga
+                  o'xshatish mumkin. Masalan, "burgerlike" taomlar yoki tuzilmalarni, shuningdek, boshqa har qanday
+                  taomlarning hamburgerga o'xshashlik darajasini tavsiflash uchun ishlatilishi mumkin
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                  🍟 Fries (Kartoshka fri)
+                </button>
+              </h2>
+              <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                  Kartoshka fri — fransuz va belgiya oshxonasining mashhur taomi. U tekis bo'lmagan kartoshka
+                  bo'laklaridan
+                  tayyorlanadi, ular qovurish yoki pishirishdan oldin quritiladi. Tayyorlash usuliga qarab, kartoshka
+                  fri
+                  qovurilgan, pishirilgan yoki yarim pishirilgan bo'lishi mumkin
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="./bootstrap/bootstrap.js"></script>
+  <script src="./script.js"></script>
+</body>
+
+</html>
